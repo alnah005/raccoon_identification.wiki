@@ -1,5 +1,3 @@
-# Automating Location Bounding Box Labeling
-
 Using the ideas from [this paper](https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/2041-210X.13504?casa_token=l-GmuX5QYAsAAAAA:GR-cdix0EWAc0MqYSQiJvWUQdBOVTBOjGb0luYjKv5FUGBNN9ty82Pxr7gZlPjcYiwyK9C0azx0IwPU), we want to first investigate if it is possible to identify the locations of objects using only Microsoft's Mega Detector (Faster RCNN). 
 
 Here's a summary of available resources:

@@ -16,4 +16,4 @@ For this, megadetector, tensorflow 1, singularity, and slurm debugging were nece
 
 6. Results of the training are found in `log_files`.
 
-7. The log files were then parsed and shown [here](https://github.com/alnah005/raccoon_identification/tree/main/Results/expirement3)
+7. The log files were then parsed and shown [here](https://github.com/alnah005/raccoon_identification/tree/main/Results/experiment3)

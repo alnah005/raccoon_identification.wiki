@@ -1,0 +1,3 @@
+Since the fine tuning results from 2) didn't satisfy our needs, we changed the learning rate, batch size and data augmentation to add more robustness to the model. The validation set COCO results are shown [here](https://github.com/alnah005/raccoon_identification/blob/main/Results/experiment6/performance_result.xlsx) and the training loss is shown [here](https://github.com/alnah005/raccoon_identification/blob/main/Results/experiment6/loss_result.xlsx). 
+
+Everything else related to this experiment is found [here](https://github.com/alnah005/raccoon_identification/tree/main/Mega_detector_raccoon_transfer_learning_ll)
